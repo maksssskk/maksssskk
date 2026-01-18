@@ -4,7 +4,7 @@ Python dev-beginner | Computer science student | Video editor
 
 Currently learning Python OOP, Git, and algorithms.
 
-📩 Contact with me - kotmaks2007@gmail.com
+📩 Contact with me - aesquadcoop@gmail.com
 
 
 <!--
