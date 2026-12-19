@@ -1,10 +1,11 @@
-## Hi guys, I'm Maks Kot 🙋🏻
+## Hi, I'm Maks Kot 👋
 
-Python dev-beginner | Computer science student | Video editor
+AI & Data Science student | Python & ML | CS @ WSPA
 
-Currently learning Python OOP, Git, and algorithms.
+Currently deep-diving into Scikit-learn, ML pipelines, algorithms, and SQL.
 
-📩 Contact with me - aesquadcoop@gmail.com
+📩 Contact: ma.kot@wspa.edu.pl
+
 
 
 <!--
